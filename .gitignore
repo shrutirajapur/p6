@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.csv
+.env
+customer_support_tickets.csv
+Customer_Experience.code-workspace
+venv/
